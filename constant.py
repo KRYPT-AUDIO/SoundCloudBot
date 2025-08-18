@@ -3,8 +3,9 @@ PLAY_TIME = 10
 PAUSE_TIME = 2
 LOADING_TIMEOUT = 20
 STABLE_THRESH_HOLD = 10
-DEFAULT_URL = 'https://soundcloud.com/decentral-mike/basshead-mix2'
-PLAY_BUTTON_XPATH = '//*[@id="content"]/div/div[2]/div/div[2]/div[2]/div/div/div[1]'
-VOLUME_BUTTON_XPATH = '//*[@id="app"]/div[4]/section/div/div[3]/div[5]/div/div[2]/button'
-PLAY_TAB = '//*[@id="content"]/div/div[3]/div[1]/div/div[1]/div/div/div[2]/ul/li[1]/span/span[1]'
+DEFAULT_URL = 'https://soundcloud.com/decentral-mike/basshead-mix7?in=decentral-mike/sets/spiritual-bass-journey-mixtape'
+PLAY_BUTTON_XPATH = '//button[contains(@aria-label, "Play") and contains(@class, "playControls__play")]'
+VOLUME_BUTTON_XPATH = '//button[contains(@class, "volume")]'
+PLAY_TAB = '//*[contains(@class, "sc-ministats") and contains(@class, "sc-ministats-plays")]'
 ENABLE_WAIT=False
+REUSE_DRIVER=True  # Set to False for accurate play counting, True for faster execution
